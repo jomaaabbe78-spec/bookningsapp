@@ -9,7 +9,7 @@ Welcome to Bokningsapp - a complete booking solution for businesses.
 ### 1. Databas — Supabase (gratis)
 1. Gå till https://supabase.com och skapa ett konto
 2. Skapa ett nytt projekt
-3. Gå till SQL Editor och kör innehåller i `backend/schema.sql`
+3. Gå till SQL Editor och kör innehållet i `backend/schema.sql`
 4. Kopiera Project URL och Service Role Key
 
 ### 2. Betalning — Stripe (gratis att testa)
